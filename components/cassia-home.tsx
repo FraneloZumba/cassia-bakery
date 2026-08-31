@@ -270,7 +270,7 @@ export function CassiaHome() {
           HERO
       ===================================================== */}
 
-      <section className="relative isolate min-h-[720px] overflow-hidden bg-espresso md:min-h-[100svh]">
+      <section className="relative isolate min-h-[760px] overflow-hidden bg-espresso sm:min-h-[780px] md:min-h-[100svh]">
         <Image
           src={images.hero}
           alt="Hogazas de pan artesanal recién horneadas"
@@ -288,7 +288,7 @@ export function CassiaHome() {
         {/* Logo protagonista del hero. Está separado del navbar para que la
             identidad de Cassia forme parte real de la composición principal. */}
         <div
-          className="pointer-events-none absolute left-6 top-[112px] z-10 h-[86px] w-[220px] sm:top-[118px] sm:h-[96px] sm:w-[250px] md:left-10 md:top-[120px] md:h-[112px] md:w-[290px] lg:left-12 lg:top-[126px] lg:h-[124px] lg:w-[320px]"
+          className="pointer-events-none absolute left-10 top-[120px] z-10 hidden h-[112px] w-[290px] md:block lg:left-12 lg:top-[126px] lg:h-[124px] lg:w-[320px]"
           data-animate="hero"
           data-delay="0"
         >
@@ -299,12 +299,30 @@ export function CassiaHome() {
             priority
             aria-hidden="true"
             className="object-contain object-left invert drop-shadow-[0_8px_24px_rgba(0,0,0,0.18)]"
-            sizes="(max-width: 640px) 220px, (max-width: 768px) 250px, (max-width: 1024px) 290px, 320px"
+            sizes="(max-width: 1024px) 290px, 320px"
           />
         </div>
 
-        <div className="relative mx-auto flex min-h-[720px] max-w-[1380px] items-end px-6 pb-10 pt-32 md:min-h-[100svh] md:px-10 md:pb-12 lg:px-12 lg:pb-14">
+        <div className="relative mx-auto flex min-h-[760px] max-w-[1380px] items-end px-6 pb-10 pt-28 sm:min-h-[780px] md:min-h-[100svh] md:px-10 md:pb-12 md:pt-32 lg:px-12 lg:pb-14">
           <div className="w-full text-cream">
+            {/* En móvil el logo forma parte del flujo para que nunca se cruce
+                con la línea “Panadería artesanal · Cuenca”. */}
+            <div
+              className="relative mb-5 h-[88px] w-[230px] sm:h-[94px] sm:w-[245px] md:hidden"
+              data-animate="hero"
+              data-delay="0"
+            >
+              <Image
+                src="/cassia-logo.png"
+                alt=""
+                fill
+                priority
+                aria-hidden="true"
+                className="object-contain object-left invert drop-shadow-[0_8px_24px_rgba(0,0,0,0.18)]"
+                sizes="(max-width: 640px) 230px, 245px"
+              />
+            </div>
+
             <div
               className="mb-6 flex items-center gap-4 md:mb-8"
               data-animate="hero"
